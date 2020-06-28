@@ -20,3 +20,4 @@ repo init -u git://github.com/AOSiP/platform_manifest.git -b ten
 ```
 repo sync --force-sync --no-tags --no-clone-bundle
 ```
+[Next](https://github.com/PWN-Hunter/Downloads/wiki/Building-clean-build)
