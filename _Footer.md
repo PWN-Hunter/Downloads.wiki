@@ -1,1 +1,0 @@
-[Next](https://github.com/PWN-Hunter/Downloads/wiki/Building-clean-build)
