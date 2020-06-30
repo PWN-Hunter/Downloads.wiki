@@ -1,4 +1,5 @@
 ## Building clean rom
+* Keep in mind this guide is written in barebones right now.
 * Before starting this you need to have valid/working device tree in youre source (Gonna cover this guide later.)
 ### initialize build env
 ```
